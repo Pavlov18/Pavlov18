@@ -1,24 +1,17 @@
 # Alex Pavlov
 
-Full-stack software engineer based in South Florida. I build web applications and integrate AI assistants into everyday business workflows.
+I'm a full-stack software engineer based in South Florida. I build and maintain a multi-tenant SaaS platform and a multilingual online store.
 
-## Peonix
+I work with Python, FastAPI, SQLAlchemy, and PostgreSQL on the backend and TypeScript, React, and Next.js on the frontend.
 
-I built and run a software platform for independent florists. It connects a multilingual storefront with ordering, inventory and purchasing. My work spans the React storefront, Python APIs, PostgreSQL, automated testing and releases.
+## Engineering interests
 
-[Peonix showcase](https://github.com/Pavlov18/peonix-showcase) · [Live storefront](https://monamiflora.com) · [How a florist can check tomorrow’s supplies](https://www.linkedin.com/feed/update/urn:li:activity:7540860775867781120/)
+- **AI integrations** – I build tools with the Model Context Protocol (MCP) and define which actions require user approval.
+- **AI-assisted development** – I write technical specs, split work into tasks for coding agents, and review the resulting changes.
+- **Testing and delivery** – I use pytest and Playwright for automated tests, run code complexity checks in GitHub Actions, and use Docker for deployment.
 
-**Private demo available upon request.** I can show selected workflows using sample data during an interview.
+## Code sample
 
-## Engineering lab
-
-[Room booking in Python](https://github.com/Pavlov18/engineering-lab) explores overlapping time slots and concurrent requests with five tests. This is an independent, AI-assisted exercise.
-
-## Tools I use
-
-- Python, FastAPI, SQLAlchemy, PostgreSQL
-- TypeScript, Next.js, React
-- Model Context Protocol, Stripe Connect
-- pytest, Playwright, Docker, GitHub Actions
+[Room booking in Python](https://github.com/Pavlov18/engineering-lab) is a small, AI-assisted exercise in concurrency. It shows how to prevent double bookings when several requests arrive at once and explains where a single-process lock falls short.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/alex-pavlov-026984307/)
